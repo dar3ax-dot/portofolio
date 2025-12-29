@@ -1,0 +1,363 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma,  Verdana, sans-serif;
+    color: white;
+}
+.bg{
+    width: 100%;
+    height: 500vh;
+    background-color: rgb(20, 20, 20);
+    position: relative;
+    overflow: hidden;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Verdana, sans-serif;
+    color: white;
+}
+
+header{
+
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    
+
+    align-items: center;
+    width: 100%;
+}
+.logo{
+    width: 350px;
+    display: inline;
+    padding: 0 30px;
+    cursor: pointer;
+}
+.name-logo{
+
+}
+header ul{
+    padding: 0 20px;
+    display: flex ;
+    justify-content: space-around;
+    gap: 40px;
+}
+header ul li{
+    list-style: none;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: 0.4s;
+   
+    
+
+}
+header ul li:hover{
+    color: #c461fd;
+    transform: scale(1.05);
+}
+
+.introducing-myself{
+padding-top: 100px;
+text-align: center;
+}
+
+.introducing-myself h2{
+    padding: 50px 0;
+    color:rgb(255, 255, 255);
+    font-size: 50px;
+    
+}
+
+.img{
+    margin: auto;
+    border-radius: 10px;
+    width:99.7%;
+margin-top: 20px;
+    background-color: rgb(174, 0, 255);
+    height: 430px;
+    border: white solid 2px;
+}
+.skills{
+    margin: auto;
+    width: 100%;
+    height: 350px;
+
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    animation: RGBA 9s linear  infinite ;
+    align-items: center;
+    
+
+}
+@keyframes RGBA {
+    0%{
+        box-shadow: 5px 10px 35px rgb(225, 0, 255);
+    }
+    20%{
+        box-shadow: 5px 0px 25px rgb(225, 0, 255);
+    }
+    40%{
+        box-shadow: 5px 10px 35px rgb(225, 0, 255);
+    }
+    60%{
+    box-shadow: 5px 0px 25px rgb(225, 0, 255);
+    }
+    80%{
+        box-shadow: 5px 10px 35px rgb(225, 0, 255);
+    }
+    100%{
+        box-shadow: 5px 0px 25px  rgb(225, 0, 255);
+    }
+}
+.skills img{
+
+  width: 240px;
+  padding: 15px;
+  animation: slide infinite  linear 8s ;
+  transition: 0.3s;
+  position: relative;
+border-radius: 10px;
+}
+
+
+.skills img:hover{
+    
+    width: 260px;
+    box-shadow: 0 0 33px rgba(247, 0, 255, 0.979);
+   
+
+}
+
+
+@keyframes slide {
+    0%{
+        transform: translateX(-2000px);
+    }
+    100%{
+        transform: translateX(-320px);
+    }
+    
+}
+
+.see-skills{
+    padding: 170px 0 0 0;
+    width: 100%;
+ 
+}
+.img-container{
+display: flex;
+justify-content: center;
+}
+.feature1{
+    background-color: red;
+    width: 480px;
+    height: 400px;
+    transform: translateX(350px);
+    rotate: -5deg;
+       transition:  1s;
+}
+.feature2{
+    background-color: rgb(0, 4, 255);    width: 540px;
+    height: 460px;
+    z-index: 1003;
+    transition:  1s;
+}
+.feature3{
+    background-color: rgb(0, 255, 0);    width: 480px;
+    height: 400px;
+        transform: translateX(-350px);
+    rotate: 5deg;
+       transition:  1s;
+    
+}
+
+
+.header-image{
+    overflow: hidden;
+
+}
+
+
+.profile{
+    width: 90px;
+    border-radius: 50% ;
+}
+.about-me-section{
+   
+    margin:auto ;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.about-me-text-container{
+
+    background-color: rgb(61, 61, 61);
+    display: inline-block;
+    padding: 20px;
+    max-width: 600px;
+   border-radius: 10px;
+   margin-top: 10px;
+   box-shadow: 4px 22px 90px  rgb(212, 0, 255);
+   border: #fff  solid 1px;
+   transition: 0.4s ;
+}      
+
+
+.about-me-text-container p{
+    font-size: 25px;
+font-family: cursive;
+}
+.about-me-text-container a{
+    text-decoration: none;
+    color: rgb(0, 225, 255);
+}
+
+.channels-links{
+    padding-top: 20px;
+    
+    display: inline-block;
+}
+
+.purple-letter{
+    color: rgb(219, 39, 255);
+  
+}
+
+.hight-light-word{
+    color: rgb(245, 132, 255);
+}
+
+
+
+
+.switch-language{
+    font-size: 20px;
+      
+    margin: 0 10px;
+    position: relative;
+    cursor: pointer;
+    padding: 3px;
+    font-size: 24px;
+}
+.switch-language:hover{
+    
+}
+.switch-language .language-toggle{
+    background-color: rgb(54, 54, 54); 
+    position: absolute;
+    top: 40px;
+    display: flex;
+ 
+    flex-direction: column;
+    width: 100px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 10px;
+    gap: 20px;
+    left: 0;
+    display: none;
+   
+   
+}
+
+.switch-language .language-toggle p{
+    margin: 5px 0;
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    transition: 0.7s;
+}
+.switch-language .language-toggle p:hover{
+    background-color: rgb(153, 0, 255);
+}
+
+
+.contact-section{
+    margin: auto;
+    width: 100%;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.contact-section h1{
+    text-align: center;
+}
+
+form{
+    margin: auto;
+    display: flex;
+ 
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-fake{
+    width: 100%;
+    position: relative;
+}
+.hero-fake h1{
+    position: absolute;
+    top: 10%;
+    text-align: left;
+    font-size: 115px;
+    right: 60px;
+    text-shadow: 1px 4px 50px  rgb(240, 59, 240);
+}
+
+.other-color{
+    text-shadow:20px 4px 33px rgb(255, 255, 255);
+}
+
+.withme{
+    
+    position: absolute;
+    right: 120px;
+    top: 90%;
+    font-size: 20px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.right-light{
+    box-shadow: 10px 5px 150px 20px rgb(255, 0, 255);
+    position: absolute;
+    top: -10%;
+    right: -100px;
+    z-index: ;
+   transform:rotate(180deg);
+   height:500px;
+   scale: (1.4);
+   width: 100px;
+
+}
+
+.skill-h1{
+    text-align: center;
+        padding-top: 40px;
+        font-size: 50px;
+        text-shadow: 10px 0px 90px purple;
+}
+
+.about-me-section{
+  position: relative;
+  padding-top: 200px;
+}
+.about-me-text-container{
+    position: absolute;
+    top:360px;
+}
+
+.about-me-section h1{
+    font-size: 50px;
+    margin-left: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   
+}
